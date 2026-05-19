@@ -18,7 +18,7 @@ require (
 	github.com/olekukonko/tablewriter v1.1.0
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
-	github.com/spf13/cobra v1.10.1
+	github.com/spf13/cobra v1.10.2
 	go.uber.org/zap v1.27.0
 	golang.org/x/crypto v0.48.0 // indirect
 	golang.org/x/sys v0.41.0
@@ -109,8 +109,8 @@ require (
 	golang.org/x/term v0.40.0
 	google.golang.org/grpc v1.75.1
 	gopkg.in/yaml.v2 v2.4.0
-	helm.sh/helm/v3 v3.18.3
-	sigs.k8s.io/kustomize/kyaml v0.19.0
+	helm.sh/helm/v3 v3.20.2
+	sigs.k8s.io/kustomize/kyaml v0.20.1
 	vitess.io/vitess v0.23.3
 )
 
